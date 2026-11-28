@@ -1,4 +1,13 @@
-<!--
+## Website Preview
+https://nhelixx.netlify.app
+
+## Website Purpose
+Personal website and portfolio for Nhelixx.
+
+## Checklist
+- [x] I have verified that my domain is available.
+- [x] I have added the required DNS records.
+- [x] I have followed the is-a.dev registration guidelines.<!--
 YOU MUST FILL OUT THIS ENTIRE TEMPLATE FOR YOUR PR TO BE APPROVED!
 
 DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR WILL FAIL VALIDATION!
